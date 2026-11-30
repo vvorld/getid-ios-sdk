@@ -22,8 +22,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "GetID",
-      url: "https://github.com/vvorld/getid-ios-sdk/releases/download/4.2.3/GetID.xcframework.zip",
-      checksum: "7d2b0af1a26bbf5b50a9cad59be2e17686baece200f76766fdeafe1da4ee7289"),
+      url: "https://github.com/vvorld/getid-ios-sdk/releases/download/4.2.4/GetID.xcframework.zip",
+      checksum: "be931b609955d0e5a5fbdb778da58cddfb9945fecb7fe9944c0564e5282dea72"),
     .target(
       name: "_GetIDStub",
       dependencies: ["GetID", .product(name: "RecaptchaEnterprise", package: "recaptcha-enterprise-mobile-sdk"), "SwiftDraw"]),
